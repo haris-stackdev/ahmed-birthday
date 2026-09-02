@@ -1,4 +1,4 @@
-# Happy Birthday, Ahmed 🎂
+# Happy Birthday, 🎂
 
 A cinematic, interactive birthday website built with React 19, Vite, Tailwind CSS v4, and Framer Motion.
 
